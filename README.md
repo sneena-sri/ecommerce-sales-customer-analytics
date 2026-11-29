@@ -170,6 +170,7 @@ The project addresses questions including:
 
 ## Project Structure
 
+```text
 ecommerce-sales-customer-analytics/
 │
 ├── data/          # Project datasets
